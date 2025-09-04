@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preguntas Frecuentes | Alejandro Puerto | Psicólogo Digital</title>
+
+    <!-- Favicon y fuentes -->
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 y estilos propios -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos/style.css" />
+</head>
+
+<body>
+    <!-- Header fijo con navegación -->
+    <header class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="fs-4">Alejandro Puerto</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobremi.html">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portafolio.html">Portafolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="testimonios.html">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn-cta" href="agendamiento.html">Agendar cita</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <h1 class="display-4 fw-bold mb-4">Preguntas Frecuentes</h1>
+                        <p class="lead mb-4">
+                            Resolvemos las dudas más comunes sobre mis servicios, 
+                            metodología y proceso de trabajo.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="#faq" class="btn-cta btn-lg">
+                                <i class="bi bi-question-circle me-2"></i>Ver preguntas
+                            </a>
+                            <a href="agendamiento.html" class="btn btn-outline-primary btn-lg">
+                                <i class="bi bi-calendar-check me-2"></i>Agendar consulta
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="text-center">
+                            <i class="bi bi-chat-dots display-1 text-primary mb-4"></i>
+                            <h3 class="h4 text-secondary">Resolvemos tus Dudas</h3>
+                            <p class="text-muted">Información clara y transparente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Principal -->
+        <section id="faq" class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">Preguntas Más Comunes</h2>
+                    <p class="lead text-muted">Todo lo que necesitas saber sobre mis servicios</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card h-100 border-0 shadow-sm faq-card">
+                            <div class="card-body p-4">
+                                <div class="faq-icon mb-3">
+                                    <i class="bi bi-calendar-check display-4 text-primary"></i>
+                                </div>
+                                <h4 class="h5 fw-bold mb-3">¿Cómo reservo mi primera sesión?</h4>
+                                <p class="text-muted mb-4">
+                                    Es muy sencillo. Haz clic en "Agendar ahora" en cualquier página, 
+                                    elige la fecha y hora que mejor se adapte a tu agenda, y confirma tu reserva.
+                                </p>
+                                <div class="d-flex gap-2">
+                                    <a href="agendamiento.html" class="btn btn-outline-primary">Agendar Ahora</a>
+                                    <a href="servicios.html" class="btn btn-outline-secondary">Ver servicios</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card h-100 border-0 shadow-sm faq-card">
+                            <div class="card-body p-4">
+                                <div class="faq-icon mb-3">
+                                    <i class="bi bi-laptop display-4 text-primary"></i>
+                                </div>
+                                <h4 class="h5 fw-bold mb-3">¿Atiendes en línea y presencial?</h4>
+                                <p class="text-muted mb-4">
+                                    Actualmente solo ofrezco sesiones en línea para mayor flexibilidad 
+                                    y accesibilidad. Esto te permite recibir atención desde cualquier lugar.
+                                </p>
+                                <div class="d-flex gap-2">
+                                    <a href="servicios.html" class="btn btn-outline-primary">Ver modalidades</a>
+                                    <a href="sobremi.html" class="btn btn-outline-secondary">Sobre mí</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card h-100 border-0 shadow-sm faq-card">
+                            <div class="card-body p-4">
+                                <div class="faq-icon mb-3">
+                                    <i class="bi bi-credit-card display-4 text-primary"></i>
+                                </div>
+                                <h4 class="h5 fw-bold mb-3">¿Cuáles son las tarifas?</h4>
+                                <p class="text-muted mb-4">
+                                    Ofrezco diferentes paquetes y modalidades de pago flexibles. 
+                                    Las sesiones individuales cuestan $60.000 COP, con descuentos en paquetes.
+                                </p>
+                                <div class="d-flex gap-2">
+                                    <a href="servicios.html" class="btn btn-outline-primary">Ver tarifas</a>
+                                    <a href="agendamiento.html" class="btn btn-outline-secondary">Agendar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card h-100 border-0 shadow-sm faq-card">
+                            <div class="card-body p-4">
+                                <div class="faq-icon mb-3">
+                                    <i class="bi bi-clock display-4 text-primary"></i>
+                                </div>
+                                <h4 class="h5 fw-bold mb-3">¿Cuánto dura cada sesión?</h4>
+                                <p class="text-muted mb-4">
+                                    Cada sesión tiene una duración de 1 hora efectiva. Además, 
+                                    incluye seguimiento entre sesiones y recursos digitales personalizados.
+                                </p>
+                                <div class="d-flex gap-2">
+                                    <a href="servicios.html" class="btn btn-outline-primary">Ver servicios</a>
+                                    <a href="portafolio.html" class="btn btn-outline-secondary">Portafolio</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Más Preguntas -->
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">Más Preguntas</h2>
+                    <p class="lead text-muted">Información adicional que puede ser útil</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="accordion" id="accordionFAQ">
+                            <div class="accordion-item border-0 shadow-sm mb-3">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                        ¿Qué metodología utilizas?
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionFAQ">
+                                    <div class="accordion-body">
+                                        Combino la psicología tradicional con herramientas digitales innovadoras. 
+                                        Mi enfoque es integral, considerando mente, cuerpo y emociones, 
+                                        y utilizo métodos científicamente probados.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item border-0 shadow-sm mb-3">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                        ¿Ofreces sesiones de emergencia?
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                    <div class="accordion-body">
+                                        Para emergencias psicológicas, te recomiendo contactar servicios de emergencia 
+                                        o líneas de ayuda especializadas. Mi enfoque es en terapia a largo plazo.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item border-0 shadow-sm mb-3">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                        ¿Trabajas con niños y adolescentes?
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                    <div class="accordion-body">
+                                        Mi especialización es en adultos y jóvenes adultos. Para niños y adolescentes, 
+                                        te puedo recomendar colegas especializados en psicología infantil.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="card border-0 shadow-lg">
+                            <div class="card-body p-4">
+                                <h4 class="mb-3">¿No Encontraste tu Respuesta?</h4>
+                                <p class="text-muted mb-4">
+                                    Si tienes alguna pregunta específica que no está cubierta aquí, 
+                                    no dudes en contactarme directamente.
+                                </p>
+                                
+                                <div class="row g-3">
+                                    <div class="col-6">
+                                        <div class="text-center p-3">
+                                            <i class="bi bi-envelope display-4 text-primary"></i>
+                                            <h6 class="mt-2">Email</h6>
+                                            <small>Respuesta en 24h</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="text-center p-3">
+                                            <i class="bi bi-whatsapp display-4 text-success"></i>
+                                            <h6 class="mt-2">WhatsApp</h6>
+                                            <small>Respuesta rápida</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mt-4">
+                                    <a href="mailto:alejandro.psicotech@gmail.com" class="btn btn-outline-primary me-2">
+                                        <i class="bi bi-envelope me-2"></i>Enviar Email
+                                    </a>
+                                    <a href="https://wa.me/573153188907" class="btn btn-success" target="_blank">
+                                        <i class="bi bi-whatsapp me-2"></i>WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Información de Contacto -->
+        <section class="py-5 bg-primary text-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <h2 class="display-5 fw-bold mb-4">¿Tienes Más Dudas?</h2>
+                        <p class="lead mb-4">
+                            Estoy aquí para ayudarte. Si necesitas más información sobre mis servicios, 
+                            metodología o cualquier otra inquietud, no dudes en contactarme.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="agendamiento.html" class="btn btn-light btn-lg">
+                                <i class="bi bi-calendar-check me-2"></i>Agendar consulta
+                            </a>
+                            <a href="servicios.html" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-info-circle me-2"></i>Ver servicios
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="text-center p-3">
+                                    <i class="bi bi-clock-history display-4 text-warning"></i>
+                                    <h5 class="mt-2">Respuesta Rápida</h5>
+                                    <small>En menos de 24 horas</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="text-center p-3">
+                                    <i class="bi bi-shield-check display-4 text-success"></i>
+                                    <h5 class="mt-2">Confidencialidad</h5>
+                                    <small>100% garantizada</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <div class="card border-0 shadow-lg">
+                            <div class="card-body p-5">
+                                <h2 class="display-5 fw-bold mb-4">¿Listo para Comenzar?</h2>
+                                <p class="lead mb-4">
+                                    Ahora que tienes toda la información, agenda tu primera sesión 
+                                    y da el primer paso hacia tu bienestar emocional.
+                                </p>
+                                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                    <a href="agendamiento.html" class="btn-cta btn-lg">
+                                        <i class="bi bi-calendar-check me-2"></i>¡Agenda ahora!
+                                    </a>
+                                    <a href="index.html" class="btn btn-outline-primary btn-lg">
+                                        <i class="bi bi-arrow-left me-2"></i>Volver al inicio
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Explora</h5>
+                    <ul class="nav flex-column">
+                        <li><a href="index.html" class="nav-link p-0">Inicio</a></li>
+                        <li><a href="sobremi.html" class="nav-link p-0">Sobre mí</a></li>
+                        <li><a href="servicios.html" class="nav-link p-0">Servicios</a></li>
+                        <li><a href="portafolio.html" class="nav-link p-0">Portafolio</a></li>
+                        <li><a href="testimonios.html" class="nav-link p-0">Testimonios</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <form action="https://formsubmit.co/alejandro.psicotech@gmail.com" method="POST">
+                        <h5 class="mb-3">Suscríbete al boletín</h5>
+                        <p class="mb-3">Recibe consejos de bienestar emocional cada mes.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-2">
+                            <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                            <button class="btn btn-primary" type="submit">Suscribirme</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top">
+                <p class="mb-3">© 2025 Alejandro Puerto. Todos los derechos reservados.</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://www.linkedin.com/in/alejandro-puerto02" class="social-link" target="_blank">
+                        <i class="bi bi-linkedin fs-4"></i>
+                    </a>
+                    <a href="https://www.instagram.com/alejandro.psicotech/" class="social-link" target="_blank">
+                        <i class="bi bi-instagram fs-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts/scripts.js"></script>
+</body>
+
+</html>

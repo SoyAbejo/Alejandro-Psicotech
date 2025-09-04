@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alejandro Puerto | Psicólogo Digital</title>
+
+    <!-- Favicon y fuentes -->
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 y estilos propios -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos/style.css" />
+</head>
+
+<body>
+    <!-- Header fijo con navegación -->
+    <header class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="fs-4">Alejandro Puerto</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobremi.html">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portafolio.html">Portafolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="testimonios.html">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn-cta" href="agendamiento.html">Agendar cita</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor principal con scroll snap -->
+    <div class="scroll-container">
+        <!-- Sección Hero -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="hero-content" data-aos="fade-right">
+                            <h1 class="display-4 fw-bold mb-4">Soy Alejandro Puerto</h1>
+                            <h2 class="h3 text-secondary mb-4">Psicólogo Digital</h2>
+                            <p class="lead mb-5">
+                                Acompaño a personas con afecciones emocionales, cuidadores y pacientes con enfermedades
+                                crónicas, ofreciendo sesiones individuales con seguimiento entre encuentros y recursos
+                                digitales
+                                personalizados.
+                            </p>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a class="btn-cta btn-lg" href="agendamiento.html">
+                                    <i class="bi bi-calendar-check me-2"></i>Agendar ahora
+                                </a>
+                                <a class="btn btn-outline-primary btn-lg" href="sobremi.html">
+                                    <i class="bi bi-person me-2"></i>Conoce más
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="hero-image" data-aos="fade-left">
+                            <img src="multimedia/foto sin fondo.png" alt="Alejandro Puerto - Psicólogo Digital"
+                                class="img-fluid rounded-3 shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sección Servicios Destacados -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 text-center mb-3">
+                        <h2 class="display-5 fw-bold mb-3">Mis Servicios</h2>
+                        <p class="lead text-muted">Soluciones integrales para tu bienestar emocional</p>
+                    </div>
+                    <div class="col-12">
+                        <div class="row g-4">
+                            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                                <div class="service-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="service-icon mb-3">
+                                            <i class="bi bi-person-heart display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">Sesiones Individuales</h3>
+                                        <p class="text-muted mb-4">Acompañamiento emocional personalizado con
+                                            seguimiento continuo.</p>
+                                        <a href="servicios.html" class="btn btn-outline-primary">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                                <div class="service-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="service-icon mb-3">
+                                            <i class="bi bi-people display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">Talleres Corporativos</h3>
+                                        <p class="text-muted mb-4">Bienestar emocional para equipos con herramientas
+                                            digitales.</p>
+                                        <a href="servicios.html" class="btn btn-outline-primary">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                                <div class="service-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="service-icon mb-3">
+                                            <i class="bi bi-heart-pulse display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">Acompañamiento a Cuidadores</h3>
+                                        <p class="text-muted mb-4">Apoyo emocional especializado para quienes cuidan de
+                                            otros.</p>
+                                        <a href="servicios.html" class="btn btn-outline-primary">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Portafolio -->
+        <!-- Sección Portafolio Corregida -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- En móvil, el texto aparece primero -->
+                    <div class="col-lg-6 order-lg-1 order-2 mb-4 mb-lg-0" data-aos="fade-right">
+                        <h2 class="display-5 fw-bold mb-4">Portafolio</h2>
+                        <h3 class="h4 text-secondary mb-4">Programa Psicoeducativo para Cuidadores</h3>
+                        <p class="lead mb-4">
+                            Fortalecimiento emocional de cuidadores a través de sesiones virtuales, material
+                            práctico y seguimiento personalizado.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="portafolio.html" class="btn-cta btn-lg">
+                                <i class="bi bi-folder2-open me-2"></i>Ver portafolio
+                            </a>
+                            <a href="servicios.html" class="btn btn-outline-primary btn-lg">
+                                <i class="bi bi-info-circle me-2"></i>Más información
+                            </a>
+                        </div>
+                    </div>
+                    <!-- En móvil, la imagen aparece segunda -->
+                    <div class="col-lg-6 order-lg-2 order-1 mb-4 mb-lg-0" data-aos="fade-left">
+                        <div class="portfolio-image text-center">
+                            <img src="multimedia/cronicos.png" alt="Programa para Cuidadores"
+                                class="img-fluid rounded-3 shadow-lg" style="max-height: 400px; width: auto;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Testimonios -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold mb-3">Testimonios</h2>
+                        <p class="lead text-muted">Lo que dicen mis pacientes y clientes</p>
+                    </div>
+                    <div class="col-12">
+                        <div class="row g-4">
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                                <div class="testimonial-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="testimonial-avatar mb-3">
+                                            <img src="multimedia/perfil1.png" alt="Laura G" class="rounded-circle"
+                                                width="80">
+                                        </div>
+                                        <p class="mb-3">"Alejandro me ayudó a encontrar herramientas digitales que
+                                            realmente hicieron la diferencia en mi autocuidado."</p>
+                                        <h5 class="fw-bold text-primary">Laura G</h5>
+                                        <small class="text-muted">Paciente individual</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                                <div class="testimonial-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="testimonial-avatar mb-3">
+                                            <img src="multimedia/perfil2.png" alt="Equipo XYZ" class="rounded-circle"
+                                                width="80">
+                                        </div>
+                                        <p class="mb-3">"Su enfoque integral y empático transformó el ambiente de
+                                            nuestro equipo de trabajo."</p>
+                                        <h5 class="fw-bold text-primary">Equipo XYZ</h5>
+                                        <small class="text-muted">Taller corporativo</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                                <div class="testimonial-card h-100">
+                                    <div class="card-body text-center p-4">
+                                        <div class="testimonial-avatar mb-3">
+                                            <img src="multimedia/perfil3.png" alt="Javier M" class="rounded-circle"
+                                                width="80">
+                                        </div>
+                                        <p class="mb-3">"La asesoría para cuidadores fue un salvavidas emocional para mi
+                                            familia."</p>
+                                        <h5 class="fw-bold text-primary">Javier M</h5>
+                                        <small class="text-muted">Cuidador familiar</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección FAQ -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold mb-3">Preguntas Frecuentes</h2>
+                        <p class="lead text-muted">Resolvemos tus dudas más comunes</p>
+                    </div>
+                    <div class="col-12">
+                        <div class="row g-4">
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                                <div class="faq-card">
+                                    <div class="card-body text-center p-4">
+                                        <div class="faq-icon mb-3">
+                                            <i class="bi bi-calendar-check display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">¿Cómo reservo mi primera sesión?</h3>
+                                        <p class="text-muted mb-4">Haz clic en "Agendar ahora" y elige fecha y hora.</p>
+                                        <a href="agendamiento.html" class="btn btn-outline-primary">Agendar Ahora</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                                <div class="faq-card">
+                                    <div class="card-body text-center p-4">
+                                        <div class="faq-icon mb-3">
+                                            <i class="bi bi-laptop display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">¿Atiendes en línea y presencial?</h3>
+                                        <p class="text-muted mb-4">Actualmente solo ofrezco sesiones en línea para mayor
+                                            flexibilidad.</p>
+                                        <a href="servicios.html" class="btn btn-outline-primary">Ver modalidades</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                                <div class="faq-card">
+                                    <div class="card-body text-center p-4">
+                                        <div class="faq-icon mb-3">
+                                            <i class="bi bi-credit-card display-4 text-primary"></i>
+                                        </div>
+                                        <h3 class="h5 fw-bold mb-3">¿Cuáles son las tarifas?</h3>
+                                        <p class="text-muted mb-4">Ofrezco diferentes paquetes y modalidades de pago
+                                            flexibles.</p>
+                                        <a href="servicios.html" class="btn btn-outline-primary">Ver tarifas</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 text-center">
+                        <div class="contact-content" data-aos="zoom-in">
+                            <div class="contact-icon mb-4">
+                                <i class="bi bi-cup-hot display-1 text-primary"></i>
+                            </div>
+                            <h2 class="display-5 fw-bold mb-4">¿Listo para comenzar?</h2>
+                            <p class="lead mb-5">Agenda tu primera sesión y da el primer paso hacia tu bienestar
+                                emocional</p>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <a href="agendamiento.html" class="btn-cta btn-lg">
+                                    <i class="bi bi-calendar-check me-2"></i>¡Agenda ahora!
+                                </a>
+                                <a href="sobremi.html" class="btn btn-outline-primary btn-lg">
+                                    <i class="bi bi-person me-2"></i>Conoce más sobre mí
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Explora</h5>
+                    <ul class="nav flex-column">
+                        <li><a href="sobremi.html" class="nav-link p-0">Sobre mí</a></li>
+                        <li><a href="servicios.html" class="nav-link p-0">Servicios</a></li>
+                        <li><a href="portafolio.html" class="nav-link p-0">Portafolio</a></li>
+                        <li><a href="testimonios.html" class="nav-link p-0">Testimonios</a></li>
+                        <li><a href="#faq" class="nav-link p-0">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <form action="https://formsubmit.co/alejandro.psicotech@gmail.com" method="POST">
+                        <h5 class="mb-3">Suscríbete al boletín</h5>
+                        <p class="mb-3">Recibe novedades y consejos útiles cada mes.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-2">
+                            <input type="email" name="email" class="form-control" placeholder="Tu correo electrónico"
+                                required>
+                            <button class="btn btn-primary" type="submit">Suscribirme</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top">
+                <p class="mb-3">© 2025 Alejandro Puerto. Todos los derechos reservados.</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://www.linkedin.com/in/alejandro-puerto02" class="social-link">
+                        <i class="bi bi-linkedin fs-4"></i>
+                    </a>
+                    <a href="https://www.instagram.com/alejandro.psicotech/" class="social-link">
+                        <i class="bi bi-instagram fs-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts/scripts.js"></script>
+</body>
+
+</html>
